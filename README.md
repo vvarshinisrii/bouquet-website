@@ -36,6 +36,4 @@ It represent a realistic eCommerce front-end for a bouqut store.
 Author
 Srivarshini k
 
-
-
 C
